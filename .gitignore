@@ -1,0 +1,44 @@
+# Python virtual environments & dependencies
+myenv1/
+venv/
+.venv/
+env/
+ENV/
+requirements-dev.txt
+
+# Python compiler cache & metadata
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Node modules & packaging
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Production build outputs
+frontend/dist/
+frontend/build/
+
+# Local configurations & secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+backend/.env
+
+# Editor & OS files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+.DS_Store
+Thumbs.db

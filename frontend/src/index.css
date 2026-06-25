@@ -1,0 +1,4 @@
+/* Core theme import */
+@import './styles/main.css';
+@import './styles/dashboard.css';
+@import './styles/blog.css';

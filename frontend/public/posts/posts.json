@@ -1,0 +1,30 @@
+[
+  {
+    "slug": "evolution-of-large-language-models-",
+    "title": "Evolution of large language models ",
+    "summary": "A comprehensive look at Evolution of large language models .",
+    "date": "2026-06-26T00:37:20.669132",
+    "tags": [
+      "Machine Learning",
+      "Artificial Intelligence"
+    ],
+    "readingTime": "3 min read",
+    "wordCount": 515,
+    "filename": "evolution-of-large-language-models-.md"
+  },
+  {
+    "slug": "large-language-models-optimization-and-quantization-techniques",
+    "title": "Large Language Models optimization and quantization techniques",
+    "summary": "An in-depth exploration of model compression techniques for large language models, explaining the mechanics of INT8, INT4, AWQ, and GPTQ.",
+    "date": "2026-06-26T00:14:02.158117",
+    "tags": [
+      "LLMs",
+      "Quantization",
+      "Model Optimization",
+      "Deep Learning"
+    ],
+    "readingTime": "2 min read",
+    "wordCount": 488,
+    "filename": "large-language-models-optimization-and-quantization-techniques.md"
+  }
+]
